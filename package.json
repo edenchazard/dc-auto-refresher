@@ -50,8 +50,8 @@
     "@types/node": "^26.6.11",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "oxfmt": "^0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "1.98.0",
     "postcss": "^8.5.33",
     "vitest": "^5.1.2"
   },
