@@ -52,7 +52,7 @@
     "@types/react-dom": "19.3.0",
     "oxfmt": "^0.83.0",
     "oxlint": "1.98.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "vitest": "^5.1.2"
   },
   "allowScripts": {
