@@ -12,7 +12,7 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-time-picker": "^8.1.0",
-    "react-tooltip": "^6.0.14",
+    "react-tooltip": "^6.0.16",
     "tailwindcss": "^4.3.5",
     "typescript": "7.1.2",
     "usehooks-ts": "^3.1.1",
